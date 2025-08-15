@@ -447,6 +447,29 @@ export default function CasinoPage() {
                                     PNG ONLINE CASINO APK will notify you of planned maintenance through in-app notifications, social media platforms, official website or your email. This will help you pre-plan and avoid interruptions.
                                 </p>
                             </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">FAQs</h3>
+                                <div className="space-y-4">
+                                    <h4 className="text-xl font-bold">Is PNG ONLINE CASINO APK legit?</h4>
+                                    <p className="leading-relaxed">
+                                        Yes, it is a trusted platform to play games and earn money.
+                                    </p>
+                                </div>
+                                <div className="space-y-4">
+                                    <h4 className="text-xl font-bold">Is PNG ONLINE CASINO safe?</h4>
+                                    <p className="leading-relaxed">
+                                        Yes, PNG ONLINE CASINO APK is safe and secure to download. User information is stored securely and all transactions are also safe.
+                                    </p>
+                                </div>
+                                <div className="space-y-4">
+                                    <h4 className="text-xl font-bold">What games can I play on PNG ONLINE CASINO APK?</h4>
+                                    <p className="leading-relaxed">
+                                        There are various games to enjoy. You will find everything from live dealer games and arcade games to slot games and table games. Some of the most frequently played games are poker, baccarat, blackjack and roulette.
+                                    </p>
+                                </div>
+                            </div>
+
                         </CardContent>
                     </Card>
                 </section>
@@ -458,5 +481,7 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
+
+    
 
     
