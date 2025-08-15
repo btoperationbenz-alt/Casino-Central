@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
                         <h2 className="text-3xl font-bold font-headline">Privacy Policy for PNG ONLINE CASINO</h2>
 
                         <div className="space-y-2">
-                            <p>At PNG ONLINE CASINO, accessible from /, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by PNG ONLINE CASINO and how we use it.</p>
+                            <p>At PNG ONLINE CASINO, accessible from, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by PNG ONLINE CASINO and how we use it.</p>
                             <p>If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us at privacy@pngonlinecasino.com.</p>
                             <p>This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in PNG ONLINE CASINO. This policy is not applicable to any information collected offline or via channels other than this website.</p>
                         </div>
@@ -119,7 +119,7 @@ export default function PrivacyPolicyPage() {
                             <p>We would like to make sure you are fully aware of all of your data protection rights. Every user is entitled to the following:</p>
                             <ul className="list-disc list-inside space-y-1">
                                 <li>The right to access – You have the right to request copies of your personal data. We may charge you a small fee for this service.</li>
-                                <li>The right to rectification – You have the right to request that we correct any information you believe is inaccurate. You also have the right to request that we complete the information you believe is incomplete.</li>
+                                <li>The right to rectification – You have the right to request that we correct any information you believe is inaccurate. You also have the right to to request that we complete the information you believe is incomplete.</li>
                                 <li>The right to erasure – You have the right to request that we erase your personal data, under certain conditions.</li>
                                 <li>The right to restrict processing – You have the right to request that we restrict the processing of your personal data, under certain conditions.</li>
                                 <li>The right to object to processing – You have the right to object to our processing of your personal data, under certain conditions.</li>
