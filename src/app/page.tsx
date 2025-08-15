@@ -430,6 +430,23 @@ export default function CasinoPage() {
                                     </Card>
                                 </div>
                             </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Conclusion</h3>
+                                <p className="leading-relaxed">
+                                    PNG ONLINE CASINO APK is an amazing gaming platform where you can also make real money. There are various games that you can play such as table games, arcade games, live games and slot games. One of the unique features of this application is that it is easy to use because it has a user-friendly interface.
+                                </p>
+                                <p className="leading-relaxed">
+                                    Furthermore, this application is free to download and register. You can download it on any device including Android, iOS and PC. If there are any issues or concerns, you can always contact the customer support team who are there 24/7 to help users. Don't forget to get this free application but remember not to get addicted to it. Although, it gives you the opportunity to make money, make sure you don't bet too much to avoid the risk of losing money.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Important</h3>
+                                <p className="leading-relaxed">
+                                    PNG ONLINE CASINO APK will notify you of planned maintenance through in-app notifications, social media platforms, official website or your email. This will help you pre-plan and avoid interruptions.
+                                </p>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
@@ -441,6 +458,5 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
-}
 
     
