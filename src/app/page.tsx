@@ -169,6 +169,23 @@ export default function CasinoPage() {
                                     <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
                                 </div>
                             </div>
+                            <div className="space-y-4">
+                                <Image
+                                    src="https://placehold.co/800x400.png"
+                                    alt="PNG ONLINE CASINO Slot Machine"
+                                    width={800}
+                                    height={400}
+                                    data-ai-hint="slot machine"
+                                    className="rounded-lg shadow-lg w-full"
+                                />
+                                <h3 className="text-2xl font-bold font-headline pt-4">Main Features of PNG ONLINE CASINO APK</h3>
+                                <p className="leading-relaxed">
+                                    Some of the important and unique features of PNG ONLINE CASINO are given as:
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                </div>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
