@@ -7,13 +7,14 @@ import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
 import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift, CheckIcon } from "lucide-react";
 import Image from 'next/image';
+import Link from 'next/link';
 import React from "react";
 
-const NavLink = ({ icon, children }: { icon: React.ReactNode, children: React.ReactNode }) => (
-    <a href="#" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
+const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
+    <Link href={href} className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
         {icon}
         {children}
-    </a>
+    </Link>
 );
 
 export default function CasinoPage() {
@@ -26,11 +27,11 @@ export default function CasinoPage() {
                         <h1 className="font-headline">PNG ONLINE CASINO</h1>
                     </div>
                     <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-                        <NavLink icon={<Home className="w-4 h-4" />}>Home</NavLink>
-                        <NavLink icon={<Shield className="w-4 h-4" />}>Privacy Policy</NavLink>
-                        <NavLink icon={<Mail className="w-4 h-4" />}>Contact Us</NavLink>
-                        <NavLink icon={<Info className="w-4 h-4" />}>About Us</NavLink>
-                        <NavLink icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
+                        <NavLink href="/" icon={<Home className="w-4 h-4" />}>Home</NavLink>
+                        <NavLink href="/privacy-policy" icon={<Shield className="w-4 h-4" />}>Privacy Policy</NavLink>
+                        <NavLink href="#" icon={<Mail className="w-4 h-4" />}>Contact Us</NavLink>
+                        <NavLink href="#" icon={<Info className="w-4 h-4" />}>About Us</NavLink>
+                        <NavLink href="#" icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
                     </nav>
                      <Button variant="outline" className="md:hidden">
                         Menu
@@ -481,7 +482,4 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
-
-    
-
-    
+}
