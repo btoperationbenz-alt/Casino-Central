@@ -2,71 +2,146 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { ArrowDownToLine, LogIn, MessageCircle, Send, UserPlus, Globe, Crown } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon } from "lucide-react";
+import Image from 'next/image';
 import React from "react";
 
-const NeonIcon = ({ children }: { children: React.ReactNode }) => (
-  <div className="text-lime-400 drop-shadow-[0_0_6px_theme(colors.lime.400)]">
-    {children}
-  </div>
+const NavLink = ({ icon, children }: { icon: React.ReactNode, children: React.ReactNode }) => (
+    <a href="#" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
+        {icon}
+        {children}
+    </a>
 );
 
 export default function CasinoPage() {
-  return (
-    <div className="bg-background text-foreground min-h-screen flex flex-col items-center justify-center p-4 antialiased font-body sm:p-6 md:p-8">
-      <header className="w-full max-w-2xl text-center mb-8">
-        <div className="flex items-center justify-center gap-3 text-4xl sm:text-5xl font-bold">
-          <NeonIcon><Crown className="w-10 h-10" /></NeonIcon>
-          <h1 className="font-headline animate-text-glow">PNG ONLINE CASINO</h1>
-        </div>
-        <p className="mt-2 text-lg text-accent">Your Ultimate Gaming Destination</p>
-      </header>
-
-      <main className="w-full max-w-md">
-        <Card className="bg-card/70 border-primary/20 shadow-lg shadow-primary/10 backdrop-blur-sm">
-          <CardContent className="p-6 space-y-4">
-            <Button size="lg" className="w-full text-lg py-7 bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-lg animate-pulse-glow">
-              <UserPlus className="w-6 h-6 mr-3" /> REGISTER ID
-            </Button>
-            <Button size="lg" className="w-full text-lg py-7 bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg">
-              <MessageCircle className="w-6 h-6 mr-3" /> WHATSAPP
-            </Button>
-            <Button size="lg" className="w-full text-lg py-7 bg-sky-500 hover:bg-sky-600 text-white rounded-lg shadow-lg">
-              <Send className="w-6 h-6 mr-3" /> TELEGRAM
-            </Button>
-            <Button size="lg" className="w-full text-lg py-7 bg-secondary hover:bg-secondary/80 text-secondary-foreground rounded-lg shadow-lg">
-              <Globe className="w-6 h-6 mr-3" /> WEBSITE
-            </Button>
-
-            <Separator className="my-4 bg-primary/20" />
-
-            <div className="text-center">
-                <p className="text-accent tracking-wider font-semibold">DOWNLOAD LINK</p>
-                <div className="flex flex-col sm:flex-row gap-4 mt-3">
-                    <Button size="lg" className="flex-1 text-md py-6 bg-gray-700 hover:bg-gray-800 text-white rounded-lg">
-                        <ArrowDownToLine className="w-5 h-5 mr-2" /> iOS
-                    </Button>
-                    <Button size="lg" className="flex-1 text-md py-6 bg-gray-700 hover:bg-gray-800 text-white rounded-lg">
-                        <ArrowDownToLine className="w-5 h-5 mr-2" /> ANDROID
+    return (
+        <div className="bg-background text-foreground min-h-screen flex flex-col antialiased font-body">
+            <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm">
+                <div className="container mx-auto flex items-center justify-between p-4">
+                    <div className="flex items-center gap-2 text-2xl font-bold text-primary">
+                        <Gamepad2 className="w-8 h-8" />
+                        <h1 className="font-headline">ONLINE CASINO</h1>
+                    </div>
+                    <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+                        <NavLink icon={<Home className="w-4 h-4" />}>Home</NavLink>
+                        <NavLink icon={<Shield className="w-4 h-4" />}>Privacy Policy</NavLink>
+                        <NavLink icon={<Mail className="w-4 h-4" />}>Contact Us</NavLink>
+                        <NavLink icon={<Info className="w-4 h-4" />}>About Us</NavLink>
+                        <NavLink icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
+                    </nav>
+                     <Button variant="outline" className="md:hidden">
+                        Menu
                     </Button>
                 </div>
-            </div>
+                <Separator />
+            </header>
 
-            <Separator className="my-4 bg-primary/20" />
+            <main className="container mx-auto p-4 md:p-8 flex-grow">
+                <section className="text-center mb-8">
+                    <h2 className="text-3xl md:text-4xl font-bold font-headline">
+                        Online Casino APK for Android | Original APK Download 2025
+                    </h2>
+                    <div className="mt-4 flex justify-center gap-2">
+                        <Badge variant="default">ONLINE CASINO APK</Badge>
+                        <Badge variant="secondary">Online Casino App</Badge>
+                    </div>
+                </section>
 
-            <Button size="lg" className="w-full text-lg py-7 bg-accent hover:bg-accent/90 text-background rounded-lg shadow-lg animate-pulse-glow" style={{ animationDelay: '0.5s' }}>
-              <LogIn className="w-6 h-6 mr-3" /> LOGIN
-            </Button>
+                <section className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                    <div className="flex justify-center md:justify-end">
+                        <Image
+                            src="https://placehold.co/256x256.png"
+                            alt="Online Casino App Logo"
+                            width={256}
+                            height={256}
+                            data-ai-hint="casino logo"
+                            className="rounded-3xl shadow-lg border-4 border-primary/50"
+                        />
+                    </div>
 
-          </CardContent>
-        </Card>
-      </main>
+                    <div className="md:col-span-2">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div>
+                            <ul className="space-y-4 text-lg">
+                                <li className="flex items-center gap-3">
+                                    <Zap className="w-6 h-6 text-primary" />
+                                    <span>Version:</span>
+                                    <span className="font-semibold ml-auto">2025</span>
+                                </li>
+                                <li className="flex items-center gap-3">
+                                    <Wrench className="w-6 h-6 text-primary" />
+                                    <span>Requires:</span>
+                                    <span className="font-semibold ml-auto">Android 4.4+</span>
+                                </li>
+                                <li className="flex items-center gap-3">
+                                    <User className="w-6 h-6 text-primary" />
+                                    <span>Developer:</span>
+                                    <span className="font-semibold ml-auto">Online Casino</span>
+                                </li>
+                                <li className="flex items-center gap-3">
+                                    <BotIcon className="w-6 h-6 text-primary" />
+                                    <span>Genre:</span>
+                                    <span className="font-semibold ml-auto">Cards</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div className="flex flex-col items-center justify-center space-y-4">
+                            <div className="flex gap-4">
+                                <Card className="bg-green-500/10 border-green-500 text-center p-4">
+                                    <CardContent className="p-0">
+                                        <ThumbsUp className="w-8 h-8 text-green-500 mx-auto" />
+                                        <p className="text-2xl font-bold mt-2 text-green-400">+ 14321</p>
+                                    </CardContent>
+                                </Card>
+                                <Card className="bg-red-500/10 border-red-500 text-center p-4">
+                                    <CardContent className="p-0">
+                                        <ThumbsDown className="w-8 h-8 text-red-500 mx-auto" />
+                                        <p className="text-2xl font-bold mt-2 text-red-400">- 124</p>
+                                    </CardContent>
+                                </Card>
+                            </div>
+                            <div className="text-center text-muted-foreground">
+                                <p>Votes: 1702</p>
+                                <p>Comments: 0</p>
+                            </div>
+                            <div className="flex items-center gap-1">
+                                <Star className="w-5 h-5 text-yellow-400" fill="currentColor" />
+                                <Star className="w-5 h-5 text-yellow-400" fill="currentColor" />
+                                <Star className="w-5 h-5 text-yellow-400" fill="currentColor" />
+                                <Star className="w-5 h-5 text-yellow-400" fill="currentColor" />
+                                <Star className="w-5 h-5 text-yellow-400" fill="currentColor" />
+                            </div>
+                            <Badge className="bg-green-600 text-white text-md">POPULARITY 99.86%</Badge>
+                        </div>
+                      </div>
+                    </div>
+                </section>
 
-      <footer className="w-full p-4 mt-8 text-center text-muted-foreground text-sm">
-        <p>&copy; {new Date().getFullYear()} PNG ONLINE CASINO. All rights reserved.</p>
-      </footer>
-    </div>
-  );
+                <section className="mt-12">
+                    <div className="flex flex-wrap justify-center gap-4">
+                        <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                            <Play className="w-5 h-5 mr-2" /> Android
+                        </Button>
+                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                            <Apple className="w-5 h-5 mr-2" /> iOS 64 Bit
+                        </Button>
+                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                            <Apple className="w-5 h-5 mr-2" /> iOS 32 Bit
+                        </Button>
+                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                            <Download className="w-5 h-5 mr-2" /> Windows
+                        </Button>
+                    </div>
+                </section>
+
+            </main>
+
+            <footer className="w-full p-4 mt-8 text-center text-muted-foreground text-sm border-t">
+                <p>&copy; {new Date().getFullYear()} ONLINE CASINO. All rights reserved.</p>
+            </footer>
+        </div>
+    );
 }
