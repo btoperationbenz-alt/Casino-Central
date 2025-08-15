@@ -277,6 +277,36 @@ export default function CasinoPage() {
                                 </p>
                             </div>
 
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">How to download and install in 2025</h3>
+                                <p className="leading-relaxed">How to download and install in 2025</p>
+                                
+                                <h4 className="text-xl font-bold font-headline">Android</h4>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>First of all, check whether "install from unknown sources" is enabled on your device. If not, you can enable it in Settings and Privacy.</li>
+                                    <li>Now use the link provided to you to start the download process.</li>
+                                    <li>Wait a few moments for the download to complete.</li>
+                                    <li>Now go to your "File Manager" and open "Downloads". Find the downloaded file and tap on it to complete the installation.</li>
+                                </ul>
+                                <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                    <Download className="w-5 h-5 mr-2" /> Download for Android
+                                </Button>
+
+                                <h4 className="text-xl font-bold font-headline pt-4">PNG ONLINE CASINO iOS</h4>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>Use the link to download for iOS and wait for the download to complete.</li>
+                                    <li>Check the file in your downloads and complete the installation.</li>
+                                </ul>
+                                <div className="flex flex-wrap gap-4">
+                                    <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                        <Download className="w-5 h-5 mr-2" /> Download for iOS 64 Bit
+                                    </Button>
+                                    <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                        <Download className="w-5 h-5 mr-2" /> Download for iOS 32 Bit
+                                    </Button>
+                                </div>
+                            </div>
+
                         </CardContent>
                     </Card>
                 </section>
@@ -288,6 +318,5 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
-}
 
     
