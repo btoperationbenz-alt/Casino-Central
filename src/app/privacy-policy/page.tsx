@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
                         <NavLink href="/" icon={<Home className="w-4 h-4" />} >Home</NavLink>
                         <NavLink href="/privacy-policy" icon={<Shield className="w-4 h-4" />}>Privacy Policy</NavLink>
                         <NavLink href="/contact" icon={<Mail className="w-4 h-4" />}>Contact Us</NavLink>
-                        <NavLink href="#" icon={<Info className="w-4 h-4" />}>About Us</NavLink>
+                        <NavLink href="/about" icon={<Info className="w-4 h-4" />}>About Us</NavLink>
                         <NavLink href="#" icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
                     </nav>
                      <Button variant="outline" className="md:hidden">
