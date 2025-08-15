@@ -344,6 +344,30 @@ export default function CasinoPage() {
                                 </ul>
                             </div>
 
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">How to create an account on PNG ONLINE CASINO APK</h3>
+                                <p className="leading-relaxed">
+                                    To create an account, you need to contact a dealer who will give you a username and password. Once you have downloaded the application, launch it and you will see the login option. Enter your username and password and click on login. Start exploring the app and your favorite games.
+                                    If you need a login guide, read the article <a href="#" className="text-primary hover:underline">PNG ONLINE CASINO Login Process</a> for more information.
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                </div>
+                            </div>
+                            
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">How to deposit and withdraw money</h3>
+                                <p className="leading-relaxed">
+                                    Since there are no direct deposit and withdrawal options in the account, you need to contact a dealer that you can find on Facebook and other platforms.
+                                </p>
+                                <h4 className="text-xl font-bold font-headline">Deposit</h4>
+                                 <ul className="list-disc list-inside space-y-2">
+                                    <li>To deposit an amount into your account, you need to contact a dealer who will give you a cash tag or QR code.</li>
+                                    <li>Use this QR code and scan with Paypal or Cash App.</li>
+                                    <li>Mention the amount you want to transfer. The minimum amount to be transferred is K20.</li>
+                                    <li>Your game account will be created and points will be loaded.</li>
+                                </ul>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
@@ -355,6 +379,6 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
-}
+
 
     
