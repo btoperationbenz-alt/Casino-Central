@@ -368,6 +368,28 @@ export default function CasinoPage() {
                                     <li>Your game account will be created and points will be loaded.</li>
                                 </ul>
                             </div>
+                            <div className="space-y-4 pt-8">
+                                <h4 className="text-xl font-bold font-headline">Withdraw</h4>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>To withdraw money, you need to contact your dealer again.</li>
+                                    <li>Mention the amount you want to withdraw.</li>
+                                    <li>Provide your Cashapp account details and the dealer will transfer the amount.</li>
+                                </ul>
+                            </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Tips and Tricks to win on PNG ONLINE CASINO APK Original</h3>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>Familiarize yourself and understand the basic features of PNG ONLINE CASINO APK Original. Play in demo mode to learn more about the rules.</li>
+                                    <li>Choose the right game and set goals. Find games that have a high Return to Player (RTP). Remember, even if the game has RTP, choose a game where you have maximum skill.</li>
+                                    <li>Set a personal strategy that suits your style.</li>
+                                    <li>Manage your time effectively, set limits and rest.</li>
+                                    <li>Try to win more bonuses and rewards through spins and referral links.</li>
+                                    <li>Manage your money effectively by setting a budget and implementing a smart betting strategy. Know when to stop and cash out your money.</li>
+                                    <li>Find out the best tips from experts who share their strategies online.</li>
+                                    <li>Monitor updates and follow community forums. Check for new updates frequently.</li>
+                                </ul>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
@@ -380,5 +402,7 @@ export default function CasinoPage() {
         </div>
     );
 
+
+    
 
     
