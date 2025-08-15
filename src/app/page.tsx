@@ -258,6 +258,24 @@ export default function CasinoPage() {
                                     <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
                                 </div>
                             </div>
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Multilingual Support</h3>
+                                <p className="leading-relaxed">
+                                    To meet the interests of people from different parts of the world, this platform introduces multilingual support. You can choose English, Malay, Chinese or other languages.
+                                </p>
+                            </div>
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">User Support</h3>
+                                <p className="leading-relaxed">
+                                    You can contact the customer support team at any time and they will be able to help you immediately. The customer support team is there 24/7 in case of any technical problems. You can also get information about the latest bonuses, rewards and features.
+                                </p>
+                            </div>
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Other features</h3>
+                                <p className="leading-relaxed">
+                                    Supports various languages such as English, Thai, Chinese and Malay. It is safe and secure. The download process is easy. It is free and has no ads.
+                                </p>
+                            </div>
 
                         </CardContent>
                     </Card>
