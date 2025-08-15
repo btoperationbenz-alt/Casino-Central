@@ -136,6 +136,42 @@ export default function CasinoPage() {
                         </Button>
                     </div>
                 </section>
+                
+                <section className="mt-12">
+                    <Card>
+                        <CardContent className="p-6 space-y-6">
+                            <div className="space-y-4">
+                                <p className="leading-relaxed">
+                                    Do you want to escape your daily routine and play something interesting? Well, PNG ONLINE CASINO APK is a platform with many games in it that will not make you bored. Get ready to have an unforgettable experience with PNG ONLINE CASINO and its advantages, you will get a lot of money. Free, safe and easy to download, this is what makes PNG ONLINE CASINO special!
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">Money-making games</Badge>
+                                    <Badge variant="secondary">PNG ONLINE CASINO APK</Badge>
+                                </div>
+                            </div>
+
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">What is PNG ONLINE CASINO APK?</h3>
+                                <p className="leading-relaxed">
+                                    The demand for money-making games has increased in recent years. Although there are dozens of gaming platforms available, where you can try your luck to make cash, not all of them are trustworthy. You don't know which platform is reliable and safe. It is important to do proper research before downloading a game application and make sure the application you choose offers the best and unique functions. Among the sea of gaming apps, PNG ONLINE CASINO emerges as a gaming platform that is not only safe but also has some of its own features.
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                    <Badge variant="secondary">Money-making games</Badge>
+                                </div>
+                            </div>
+                            <div className="space-y-4">
+                                <p className="leading-relaxed">
+                                    PNG ONLINE CASINO APK is a famous platform for casino games. It is a hub for all the interesting games that will make you earn cash. It is popular all over the world but is very famous in Singapore, Malaysia, Thailand and Indonesia. The platform offers high-quality visuals and bright colors. The sound quality is also the best. There are live dealer games, table games, slot games and arcade games that players can choose to play. This game is controlled by RNG and all decisions are random and fair. You will be amazed to know that it is compatible with many devices including Android, iOS and PC. The download process is easy, and all the steps are given below. This app frequently adds new games and other features so that users get a smooth experience.
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">Money-making games</Badge>
+                                    <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
+                                </div>
+                            </div>
+                        </CardContent>
+                    </Card>
+                </section>
 
             </main>
 
