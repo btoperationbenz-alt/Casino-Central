@@ -216,6 +216,49 @@ export default function CasinoPage() {
                                     Just like Fire Kirin, PNG ONLINE CASINO has daily, weekly, and monthly bonuses and prizes that can be used by users. You can also get prizes by sharing the link to this application. You will also get free spins from time to time.
                                 </p>
                             </div>
+
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Referral Bonus</h3>
+                                <p className="leading-relaxed">
+                                    Why not share this application with your friends who can also benefit? In addition, it means you will get a referral bonus of K50 for each link clicked and registered.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Lucky Draw</h3>
+                                <p className="leading-relaxed">
+                                    Join the lucky draw and get the chance to win big cash prizes. At first, you need to deposit a small amount to qualify for it. The more you deposit, the bigger the prize.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Smooth Experience</h3>
+                                <p className="leading-relaxed">
+                                    The PNG ONLINE CASINO user interface is fast and friendly. Everything is arranged wisely in the app, and you can instantly find out which games to play.
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">Money-making games</Badge>
+                                </div>
+                            </div>
+                            
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Fair and Trusted</h3>
+                                <p className="leading-relaxed">
+                                    This platform gives priority to responsible and fair gaming. Every game is controlled by RNG (random number generator) which means all decisions are generated randomly without any manipulation.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Easy Download Process</h3>
+                                <p className="leading-relaxed">
+                                    The download process is easy and straightforward. It is not only available for Android but iPhone users can also enjoy the game on it. Step-by-step instructions for all devices are given in the next section.
+                                </p>
+                                <div className="flex gap-2">
+                                    <Badge variant="default">Money-making games</Badge>
+                                    <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
+                                </div>
+                            </div>
+
                         </CardContent>
                     </Card>
                 </section>
