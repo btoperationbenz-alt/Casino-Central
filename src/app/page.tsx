@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
-import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon } from "lucide-react";
+import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift } from "lucide-react";
 import Image from 'next/image';
 import React from "react";
 
@@ -186,6 +186,36 @@ export default function CasinoPage() {
                                     <Badge variant="default">PNG ONLINE CASINO APK</Badge>
                                 </div>
                             </div>
+
+                             <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Main Features of PNG ONLINE CASINO APK</h3>
+                                <p className="leading-relaxed">
+                                    Several important and unique features of PNG ONLINE CASINO are provided as: <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                </p>
+                            </div>
+                            <div className="space-y-4">
+                                <h4 className="text-xl font-bold font-headline">Variety of Games</h4>
+                                <ol className="list-decimal list-inside space-y-2">
+                                    <li>
+                                        <strong>Slot games:</strong> there are hundreds of slot games to choose from. Play these games to win big jackpots. These games include Great Blue, Bonus Bears and Highway Kings.
+                                    </li>
+                                    <li>
+                                        <strong>Arcade games:</strong> play arcade games that are full of fun and fast and give yourself an adrenaline rush. This includes fish shooting, rock paper scissors and horse racing.
+                                    </li>
+                                    <li>
+                                        <strong>Table games:</strong> play famous table games like roulette, blackjack, poker and others.
+                                    </li>
+                                    <li>
+                                        <strong>Live games:</strong> play games in real time and earn money. <Badge variant="secondary">Money-making games</Badge>
+                                    </li>
+                                </ol>
+                            </div>
+                             <div className="space-y-4">
+                                <h3 className="text-2xl font-bold font-headline">Bonuses and Rewards</h3>
+                                <p className="leading-relaxed">
+                                    Just like Fire Kirin, PNG ONLINE CASINO has daily, weekly, and monthly bonuses and prizes that can be used by users. You can also get prizes by sharing the link to this application. You will also get free spins from time to time.
+                                </p>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
@@ -198,3 +228,5 @@ export default function CasinoPage() {
         </div>
     );
 }
+
+    
