@@ -390,6 +390,46 @@ export default function CasinoPage() {
                                     <li>Monitor updates and follow community forums. Check for new updates frequently.</li>
                                 </ul>
                             </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Mistakes to avoid when playing on PNG ONLINE CASINO APK</h3>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>Don't bet excessively because it can be risky.</li>
+                                    <li>Read the terms and conditions to avoid any mistakes.</li>
+                                    <li>Don't play with unrealistic expectations.</li>
+                                </ul>
+                            </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Pros and Cons of PNG ONLINE CASINO Original</h3>
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <Card className="bg-green-500/10 border-green-500">
+                                        <CardHeader>
+                                            <CardTitle className="text-green-400">Pros</CardTitle>
+                                        </CardHeader>
+                                        <CardContent>
+                                            <ul className="list-disc list-inside space-y-2">
+                                                <li>It is free.</li>
+                                                <li>Easy and fast to download and install.</li>
+                                                <li>Small app size and requires little space.</li>
+                                                <li>It is safe and secure because it prioritizes the security of user information.</li>
+                                            </ul>
+                                        </CardContent>
+                                    </Card>
+                                    <Card className="bg-red-500/10 border-red-500">
+                                        <CardHeader>
+                                            <CardTitle className="text-red-400">Cons</CardTitle>
+                                        </CardHeader>
+                                        <CardContent>
+                                            <ul className="list-disc list-inside space-y-2">
+                                                <li>Internet connection is required to play.</li>
+                                                <li>There is a risk of losing money.</li>
+                                                <li>You can get addicted to playing the games on it.</li>
+                                            </ul>
+                                        </CardContent>
+                                    </Card>
+                                </div>
+                            </div>
                         </CardContent>
                     </Card>
                 </section>
@@ -401,8 +441,6 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
-
-
-    
+}
 
     
