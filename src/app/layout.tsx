@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Crypto Casino',
-  description: 'Your Ultimate Crypto Casino',
+  title: 'PNG ONLINE CASINO',
+  description: 'Your Ultimate PNG ONLINE CASINO',
 };
 
 export default function RootLayout({

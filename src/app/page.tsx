@@ -18,14 +18,14 @@ export default function CasinoPage() {
       <header className="absolute top-0 left-0 w-full p-6 flex justify-center md:justify-start z-10">
         <div className="flex items-center gap-2 text-2xl font-bold">
           <NeonIcon><Spade className="w-6 h-6" /></NeonIcon>
-          <span className="font-headline animate-text-glow">Crypto Casino</span>
+          <span className="font-headline animate-text-glow">PNG ONLINE CASINO</span>
         </div>
       </header>
 
       <main className="container mx-auto flex flex-col items-center justify-center text-center space-y-10 md:space-y-12">
         <section className="mt-20 md:mt-10 text-center">
           <h1 className="text-5xl sm:text-6xl md:text-8xl font-bold font-headline animate-text-glow">
-            Crypto Casino
+            PNG ONLINE CASINO
           </h1>
           <p className="mt-4 text-lg md:text-xl text-accent">Your Ultimate Online Casino Experience</p>
         </section>
@@ -84,7 +84,7 @@ export default function CasinoPage() {
       </main>
 
       <footer className="absolute bottom-0 w-full p-4 text-center text-muted-foreground text-sm">
-        <p>&copy; {new Date().getFullYear()} Crypto Casino. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} PNG ONLINE CASINO. All rights reserved.</p>
       </footer>
     </div>
   );
