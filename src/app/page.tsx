@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
-import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift } from "lucide-react";
+import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift, CheckIcon } from "lucide-react";
 import Image from 'next/image';
 import React from "react";
 
@@ -307,6 +307,43 @@ export default function CasinoPage() {
                                 </div>
                             </div>
 
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">PC</h3>
+                                <p className="leading-relaxed">
+                                    To enjoy the game on a bigger screen, you can get PNG ONLINE CASINO on PC. Follow these easy steps. <Badge variant="default">Money-making games</Badge>
+                                </p>
+                                <ul className="list-disc list-inside space-y-2">
+                                    <li>First, download an emulator from a reputable website. You can download "Bluestacks".</li>
+                                    <li>Install the emulator and launch it.</li>
+                                    <li>Now download the PNG ONLINE CASINO APK file using the link on this page.</li>
+                                    <li>Drag and drop the downloaded file to the emulator and complete the installation by following the instructions.</li>
+                                </ul>
+                                <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                    <Download className="w-5 h-5 mr-2" /> Download for PC
+                                </Button>
+                                <p className="leading-relaxed pt-4">
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge> If you are looking for an older version, read the article PNG ONLINE CASINO Old Version for more information.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4 pt-8">
+                                <h3 className="text-2xl font-bold font-headline">Requirements</h3>
+                                <ul className="space-y-2">
+                                    <li className="flex items-center gap-2">
+                                        <CheckIcon className="w-5 h-5 text-green-500" />
+                                        <span>Android 8.0 and above.</span>
+                                    </li>
+                                    <li className="flex items-center gap-2">
+                                        <CheckIcon className="w-5 h-5 text-green-500" />
+                                        <span>iOS 12 and above.</span>
+                                    </li>
+                                    <li className="flex items-center gap-2">
+                                        <CheckIcon className="w-5 h-5 text-green-500" />
+                                        <span>You must be 18 years or older.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
                         </CardContent>
                     </Card>
                 </section>
@@ -318,5 +355,6 @@ export default function CasinoPage() {
             </footer>
         </div>
     );
+}
 
     
