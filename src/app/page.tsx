@@ -23,7 +23,7 @@ export default function CasinoPage() {
                 <div className="container mx-auto flex items-center justify-between p-4">
                     <div className="flex items-center gap-2 text-2xl font-bold text-primary">
                         <Gamepad2 className="w-8 h-8" />
-                        <h1 className="font-headline">ONLINE CASINO</h1>
+                        <h1 className="font-headline">PNG ONLINE CASINO</h1>
                     </div>
                     <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
                         <NavLink icon={<Home className="w-4 h-4" />}>Home</NavLink>
@@ -42,11 +42,11 @@ export default function CasinoPage() {
             <main className="container mx-auto p-4 md:p-8 flex-grow">
                 <section className="text-center mb-8">
                     <h2 className="text-3xl md:text-4xl font-bold font-headline">
-                        Online Casino APK for Android | Original APK Download 2025
+                        PNG ONLINE CASINO APK for Android | Original APK Download 2025
                     </h2>
                     <div className="mt-4 flex justify-center gap-2">
-                        <Badge variant="default">ONLINE CASINO APK</Badge>
-                        <Badge variant="secondary">Online Casino App</Badge>
+                        <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                        <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
                     </div>
                 </section>
 
@@ -54,7 +54,7 @@ export default function CasinoPage() {
                     <div className="flex justify-center md:justify-end">
                         <Image
                             src="https://placehold.co/256x256.png"
-                            alt="Online Casino App Logo"
+                            alt="PNG ONLINE CASINO App Logo"
                             width={256}
                             height={256}
                             data-ai-hint="casino logo"
@@ -79,7 +79,7 @@ export default function CasinoPage() {
                                 <li className="flex items-center gap-3">
                                     <User className="w-6 h-6 text-primary" />
                                     <span>Developer:</span>
-                                    <span className="font-semibold ml-auto">Online Casino</span>
+                                    <span className="font-semibold ml-auto">PNG ONLINE CASINO</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <BotIcon className="w-6 h-6 text-primary" />
@@ -140,7 +140,7 @@ export default function CasinoPage() {
             </main>
 
             <footer className="w-full p-4 mt-8 text-center text-muted-foreground text-sm border-t">
-                <p>&copy; {new Date().getFullYear()} ONLINE CASINO. All rights reserved.</p>
+                <p>&copy; {new Date().getFullYear()} PNG ONLINE CASINO. All rights reserved.</p>
             </footer>
         </div>
     );
