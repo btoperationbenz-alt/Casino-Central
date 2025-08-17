@@ -125,22 +125,22 @@ export default function CasinoPage() {
                     <div className="flex flex-wrap justify-center gap-4">
                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                <Play className="w-5 h-5 mr-2" /> Android
+                                <Download className="w-5 h-5 mr-2" /> 918KAYA DOWNLOAD
                             </Button>
                         </Link>
                          <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                <Apple className="w-5 h-5 mr-2" /> iOS 64 Bit
+                                <Download className="w-5 h-5 mr-2" /> MEGAH5 DOWNLOAD
                             </Button>
                          </Link>
                          <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                <Apple className="w-5 h-5 mr-2" /> iOS 32 Bit
+                                <Download className="w-5 h-5 mr-2" /> VPOWER DOWNLOAD
                             </Button>
                          </Link>
                          <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                <Download className="w-5 h-5 mr-2" /> Windows
+                                <Download className="w-5 h-5 mr-2" /> 888KING DOWNLOAD
                             </Button>
                          </Link>
                     </div>
@@ -245,11 +245,11 @@ export default function CasinoPage() {
 
                             <div className="space-y-4">
                                 <h3 className="text-2xl font-bold font-headline">Smooth Experience</h3>
+                                <div className="flex items-center gap-2">
                                 <p className="leading-relaxed">
                                     The PNG ONLINE CASINO user interface is fast and friendly. Everything is arranged wisely in the app, and you can instantly find out which games to play.
                                 </p>
-                                <div className="flex gap-2">
-                                    <Badge variant="default">Money-making games</Badge>
+                                <Badge variant="default">Money-making games</Badge>
                                 </div>
                             </div>
                             
@@ -522,5 +522,7 @@ export default function CasinoPage() {
         </div>
     );
 }
+
+    
 
     
