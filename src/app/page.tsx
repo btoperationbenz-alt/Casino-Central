@@ -19,12 +19,7 @@ const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode
 
 export default function CasinoPage() {
     const handleDownload = () => {
-        const link = document.createElement('a');
-        link.href = 'https://123.889ifun.com/';
-        link.setAttribute('download', '');
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+        // This function is now empty and will not trigger a download.
     };
 
     return (
@@ -543,3 +538,6 @@ export default function CasinoPage() {
 
 
 
+
+
+    
