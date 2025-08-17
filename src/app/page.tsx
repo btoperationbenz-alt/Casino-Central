@@ -285,7 +285,7 @@ export default function CasinoPage() {
                             <div className="space-y-4">
                                 <h3 className="text-2xl font-bold font-headline">Other features</h3>
                                 <p className="leading-relaxed">
-                                    Supports various languages such as English, Thai, Chinese and Malay. It is safe and secure. The download process is easy. It is free and has no ads.
+                                    Supports various languages such as English, Tok Pisin and Hiri Motu. It is safe and secure. The download process is easy. It is free and has no ads.
                                 </p>
                             </div>
 
@@ -372,12 +372,14 @@ export default function CasinoPage() {
 
                             <div className="space-y-4 pt-8">
                                 <h3 className="text-2xl font-bold font-headline">How to create an account on PNG ONLINE CASINO APK</h3>
-                                <p className="leading-relaxed">
+                                <div className="leading-relaxed">
+                                <p>
                                     To create an account, you need to contact a dealer who will give you a username and password. Once you have downloaded the application, launch it and you will see the login option. Enter your username and password and click on login. Start exploring the app and your favorite games.
                                     If you need a login guide, read the article <a href="#" className="text-primary hover:underline">PNG ONLINE CASINO Login Process</a> for more information.
                                 </p>
                                 <div className="flex gap-2">
                                     <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                </div>
                                 </div>
                             </div>
                             
@@ -494,6 +496,18 @@ export default function CasinoPage() {
                                         There are various games to enjoy. You will find everything from live dealer games and arcade games to slot games and table games. Some of the most frequently played games are poker, baccarat, blackjack and roulette.
                                     </p>
                                 </div>
+                                <div className="space-y-4">
+                                  <h4 className="text-xl font-bold">Can I play PNG ONLINE CASINO on my PC?</h4>
+                                  <p className="leading-relaxed">
+                                    Yes, you can play PNG ONLINE CASINO on PC by using an Android emulator like Bluestacks.
+                                  </p>
+                                </div>
+                                <div className="space-y-4">
+                                    <h4 className="text-xl font-bold">Is there any age restriction to play on PNG ONLINE CASINO?</h4>
+                                    <p className="leading-relaxed">
+                                    Yes, you must be 18 years or older to play on this platform.
+                                    </p>
+                                </div>
                             </div>
 
                         </CardContent>
@@ -508,3 +522,5 @@ export default function CasinoPage() {
         </div>
     );
 }
+
+    
