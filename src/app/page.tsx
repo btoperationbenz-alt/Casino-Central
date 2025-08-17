@@ -138,7 +138,7 @@ export default function CasinoPage() {
                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6" onClick={handleDownload}>
                             <Download className="w-5 h-5 mr-2" /> 918KAYA DOWNLOAD
                         </Button>
-                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                         <Link href="https://m.mega777.cc/mega/index-b.html" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                 <Download className="w-5 h-5 mr-2" /> MEGAH5 DOWNLOAD
                             </Button>
@@ -540,5 +540,6 @@ export default function CasinoPage() {
     
 
     
+
 
 
