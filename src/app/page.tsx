@@ -123,18 +123,26 @@ export default function CasinoPage() {
 
                 <section className="mt-12">
                     <div className="flex flex-wrap justify-center gap-4">
-                        <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                            <Play className="w-5 h-5 mr-2" /> Android
-                        </Button>
-                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                            <Apple className="w-5 h-5 mr-2" /> iOS 64 Bit
-                        </Button>
-                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                            <Apple className="w-5 h-5 mr-2" /> iOS 32 Bit
-                        </Button>
-                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                            <Download className="w-5 h-5 mr-2" /> Windows
-                        </Button>
+                        <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                            <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                <Play className="w-5 h-5 mr-2" /> Android
+                            </Button>
+                        </Link>
+                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                            <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                <Apple className="w-5 h-5 mr-2" /> iOS 64 Bit
+                            </Button>
+                         </Link>
+                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                            <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                <Apple className="w-5 h-5 mr-2" /> iOS 32 Bit
+                            </Button>
+                         </Link>
+                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                            <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                <Download className="w-5 h-5 mr-2" /> Windows
+                            </Button>
+                         </Link>
                     </div>
                 </section>
                 
@@ -292,9 +300,11 @@ export default function CasinoPage() {
                                     <li>Wait a few moments for the download to complete.</li>
                                     <li>Now go to your "File Manager" and open "Downloads". Find the downloaded file and tap on it to complete the installation.</li>
                                 </ul>
+                                <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                     <Download className="w-5 h-5 mr-2" /> Download for Android
                                 </Button>
+                                </Link>
 
                                 <h4 className="text-xl font-bold font-headline pt-4">PNG ONLINE CASINO iOS</h4>
                                 <ul className="list-disc list-inside space-y-2">
@@ -302,12 +312,16 @@ export default function CasinoPage() {
                                     <li>Check the file in your downloads and complete the installation.</li>
                                 </ul>
                                 <div className="flex flex-wrap gap-4">
-                                    <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                        <Download className="w-5 h-5 mr-2" /> Download for iOS 64 Bit
-                                    </Button>
-                                    <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                        <Download className="w-5 h-5 mr-2" /> Download for iOS 32 Bit
-                                    </Button>
+                                    <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                                        <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                            <Download className="w-5 h-5 mr-2" /> Download for iOS 64 Bit
+                                        </Button>
+                                    </Link>
+                                    <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                                        <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                            <Download className="w-5 h-5 mr-2" /> Download for iOS 32 Bit
+                                        </Button>
+                                    </Link>
                                 </div>
                             </div>
 
@@ -325,9 +339,11 @@ export default function CasinoPage() {
                                     <li>Now download the PNG ONLINE CASINO APK file using the link on this page.</li>
                                     <li>Drag and drop the downloaded file to the emulator and complete the installation by following the instructions.</li>
                                 </ul>
-                                <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
-                                    <Download className="w-5 h-5 mr-2" /> Download for PC
-                                </Button>
+                                <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                                    <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
+                                        <Download className="w-5 h-5 mr-2" /> Download for PC
+                                    </Button>
+                                </Link>
                                 <div className="flex items-center gap-2 pt-4">
                                      <Badge variant="default">PNG ONLINE CASINO APK</Badge>
                                      <p className="leading-relaxed">
