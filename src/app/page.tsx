@@ -190,9 +190,12 @@ export default function CasinoPage() {
 
                              <div className="space-y-4">
                                 <h3 className="text-2xl font-bold font-headline">Main Features of PNG ONLINE CASINO APK</h3>
-                                <p className="leading-relaxed">
-                                    Several important and unique features of PNG ONLINE CASINO are provided as: <Badge variant="default">PNG ONLINE CASINO APK</Badge>
-                                </p>
+                                <div className="flex items-center gap-2">
+                                    <p className="leading-relaxed">
+                                        Several important and unique features of PNG ONLINE CASINO are provided as:
+                                    </p>
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                </div>
                             </div>
                             <div className="space-y-4">
                                 <h4 className="text-xl font-bold font-headline">Variety of Games</h4>
@@ -310,9 +313,12 @@ export default function CasinoPage() {
 
                             <div className="space-y-4 pt-8">
                                 <h3 className="text-2xl font-bold font-headline">PC</h3>
-                                <p className="leading-relaxed">
-                                    To enjoy the game on a bigger screen, you can get PNG ONLINE CASINO on PC. Follow these easy steps. <Badge variant="default">Money-making games</Badge>
-                                </p>
+                                <div className="flex items-center gap-2">
+                                    <p className="leading-relaxed">
+                                        To enjoy the game on a bigger screen, you can get PNG ONLINE CASINO on PC. Follow these easy steps.
+                                    </p>
+                                    <Badge variant="default">Money-making games</Badge>
+                                </div>
                                 <ul className="list-disc list-inside space-y-2">
                                     <li>First, download an emulator from a reputable website. You can download "Bluestacks".</li>
                                     <li>Install the emulator and launch it.</li>
@@ -322,9 +328,12 @@ export default function CasinoPage() {
                                 <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                     <Download className="w-5 h-5 mr-2" /> Download for PC
                                 </Button>
-                                <p className="leading-relaxed pt-4">
-                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge> If you are looking for an older version, read the article PNG ONLINE CASINO Old Version for more information.
-                                </p>
+                                <div className="flex items-center gap-2 pt-4">
+                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                    <p className="leading-relaxed">
+                                        If you are looking for an older version, read the article PNG ONLINE CASINO Old Version for more information.
+                                    </p>
+                                </div>
                             </div>
 
                             <div className="space-y-4 pt-8">
