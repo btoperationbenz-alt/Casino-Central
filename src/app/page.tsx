@@ -54,7 +54,7 @@ export default function CasinoPage() {
                 <section className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
                     <div className="flex justify-center md:justify-end">
                         <Image
-                            src="https://placehold.co/256x256.png"
+                            src="https://res.cloudinary.com/diufnwkhh/image/upload/v1755058210/favicon_rzhyry.jpg"
                             alt="PNG ONLINE CASINO App Logo"
                             width={256}
                             height={256}
@@ -180,9 +180,9 @@ export default function CasinoPage() {
                                     className="rounded-lg shadow-lg w-full"
                                 />
                                 <h3 className="text-2xl font-bold font-headline pt-4">Main Features of PNG ONLINE CASINO APK</h3>
-                                <p className="leading-relaxed">
+                                 <div className="leading-relaxed">
                                     Some of the important and unique features of PNG ONLINE CASINO are given as:
-                                </p>
+                                </div>
                                 <div className="flex gap-2">
                                     <Badge variant="default">PNG ONLINE CASINO APK</Badge>
                                 </div>
@@ -329,8 +329,8 @@ export default function CasinoPage() {
                                     <Download className="w-5 h-5 mr-2" /> Download for PC
                                 </Button>
                                 <div className="flex items-center gap-2 pt-4">
-                                    <Badge variant="default">PNG ONLINE CASINO APK</Badge>
-                                    <p className="leading-relaxed">
+                                     <Badge variant="default">PNG ONLINE CASINO APK</Badge>
+                                     <p className="leading-relaxed">
                                         If you are looking for an older version, read the article PNG ONLINE CASINO Old Version for more information.
                                     </p>
                                 </div>
