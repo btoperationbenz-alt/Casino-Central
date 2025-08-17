@@ -126,11 +126,11 @@ export default function CasinoPage() {
 
                 <section className="mt-12">
                     <div className="flex flex-wrap justify-center gap-4">
-                        <Link href="https://123.889ifun.com/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://123.889ifun.com/" download>
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                 <Download className="w-5 h-5 mr-2" /> 918KAYA DOWNLOAD
                             </Button>
-                        </Link>
+                        </a>
                          <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                 <Download className="w-5 h-5 mr-2" /> MEGAH5 DOWNLOAD
@@ -289,7 +289,7 @@ export default function CasinoPage() {
                                 <h3 className="text-2xl font-bold font-headline">Other features</h3>
                                 <div className="flex items-baseline gap-2">
                                     <p className="leading-relaxed">
-                                        Supports various languages such as English, Tok Pisin and Hiri Motu. It is safe and secure. The download process is easy. It is free and has no ads.
+                                        Supports various languages such as English, Thai, Chinese and Malay. It is safe and secure. The download process is easy. It is free and has no ads.
                                     </p>
                                 </div>
                             </div>
@@ -533,3 +533,4 @@ export default function CasinoPage() {
     
 
     
+
