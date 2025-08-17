@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
-import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift, CheckIcon } from "lucide-react";
+import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, ThumbsUp, ThumbsDown, Star, Download, Play, Apple, BotIcon, ShieldCheck, Gamepad, Table, Users, Award, Gift, CheckIcon, UserPlus } from "lucide-react";
 import Image from 'next/image';
 import Link from 'next/link';
 import React from "react";
@@ -46,8 +46,11 @@ export default function CasinoPage() {
                         PNG ONLINE CASINO APK for Android | Original APK Download 2025
                     </h2>
                     <div className="mt-4 flex justify-center gap-2">
-                        <Badge variant="default">PNG ONLINE CASINO APK</Badge>
-                        <Badge variant="secondary">PNG ONLINE CASINO App</Badge>
+                        <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-lg text-lg px-8 py-6">
+                                <UserPlus className="w-5 h-5 mr-2" /> Join Here
+                            </Button>
+                        </Link>
                     </div>
                 </section>
 
@@ -284,9 +287,11 @@ export default function CasinoPage() {
                             </div>
                             <div className="space-y-4">
                                 <h3 className="text-2xl font-bold font-headline">Other features</h3>
-                                <p className="leading-relaxed">
-                                    Supports various languages such as English, Tok Pisin and Hiri Motu. It is safe and secure. The download process is easy. It is free and has no ads.
-                                </p>
+                                <div className="flex items-baseline gap-2">
+                                    <p className="leading-relaxed">
+                                        Supports various languages such as English, Tok Pisin and Hiri Motu. It is safe and secure. The download process is easy. It is free and has no ads.
+                                    </p>
+                                </div>
                             </div>
 
                             <div className="space-y-4 pt-8">
@@ -522,6 +527,8 @@ export default function CasinoPage() {
         </div>
     );
 }
+
+    
 
     
 
