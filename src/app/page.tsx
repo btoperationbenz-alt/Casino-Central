@@ -172,7 +172,7 @@ export default function CasinoPage() {
                             </div>
                             <div className="space-y-4">
                                 <Image
-                                    src="https://placehold.co/800x400.png"
+                                    src="https://res.cloudinary.com/diufnwkhh/image/upload/v1754923235/918kiss_ebrm9t.png"
                                     alt="PNG ONLINE CASINO Slot Machine"
                                     width={800}
                                     height={400}
