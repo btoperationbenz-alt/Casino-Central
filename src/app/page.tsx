@@ -18,8 +18,13 @@ const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode
 );
 
 export default function CasinoPage() {
-    const handleDownload = () => {
-        // This function is now empty and will not trigger a download.
+    const handleDownload = (url: string) => {
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', '');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
     };
 
     return (
@@ -145,7 +150,7 @@ export default function CasinoPage() {
                                 <Download className="w-5 h-5 mr-2" /> VPOWER DOWNLOAD
                             </Button>
                          </Link>
-                         <Link href="https://heylink.me/truspin" target="_blank" rel="noopener noreferrer">
+                         <Link href="https://cr.go888king.com" target="_blank" rel="noopener noreferrer">
                             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white rounded-lg shadow-lg text-lg px-8 py-6">
                                 <Download className="w-5 h-5 mr-2" /> 888KING DOWNLOAD
                             </Button>
@@ -293,7 +298,7 @@ export default function CasinoPage() {
                                 <h3 className="text-2xl font-bold font-headline">Other features</h3>
                                 <div className="flex items-baseline gap-2">
                                     <p className="leading-relaxed">
-                                        Supports various languages such as English, Thai, Chinese and Malay. It is safe and secure. The download process is easy. It is free and has no ads.
+                                        Supports various languages such as English, Tok Pisin and Hiri Motu. It is safe and secure. The download process is easy. It is free and has no ads.
                                     </p>
                                 </div>
                             </div>
@@ -541,6 +546,8 @@ export default function CasinoPage() {
 
 
 
+
+    
 
     
 
