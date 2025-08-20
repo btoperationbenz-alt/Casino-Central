@@ -4,9 +4,10 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { Gamepad2, Home, Shield, Mail, Info, FileText } from "lucide-react";
+import { Gamepad2, Home, Shield, Mail, Info, FileText, PanelLeft } from "lucide-react";
 import Link from 'next/link';
 import React from "react";
+import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
     <Link href={href} className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
@@ -31,9 +32,30 @@ export default function DisclaimerPage() {
                         <NavLink href="/about" icon={<Info className="w-4 h-4" />}>About Us</NavLink>
                         <NavLink href="/disclaimer" icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
                     </nav>
-                     <Button variant="outline" className="md:hidden">
-                        Menu
-                    </Button>
+                     <Sheet>
+                        <SheetTrigger asChild>
+                            <Button variant="outline" size="icon" className="md:hidden">
+                                <PanelLeft className="w-5 h-5" />
+                                <span className="sr-only">Toggle Menu</span>
+                            </Button>
+                        </SheetTrigger>
+                        <SheetContent side="left">
+                            <div className="flex flex-col gap-4 p-4">
+                                <div className="flex items-center gap-2 text-2xl font-bold text-primary">
+                                    <Gamepad2 className="w-8 h-8" />
+                                    <h1 className="font-headline">PNG ONLINE CASINO</h1>
+                                </div>
+                                <Separator />
+                                <nav className="flex flex-col gap-4">
+                                    <NavLink href="/" icon={<Home className="w-4 h-4" />} >Home</NavLink>
+                                    <NavLink href="/privacy-policy" icon={<Shield className="w-4 h-4" />}>Privacy Policy</NavLink>
+                                    <NavLink href="/contact" icon={<Mail className="w-4 h-4" />}>Contact Us</NavLink>
+                                    <NavLink href="/about" icon={<Info className="w-4 h-4" />}>About Us</NavLink>
+                                    <NavLink href="/disclaimer" icon={<FileText className="w-4 h-4" />}>Disclaimer</NavLink>
+                                </nav>
+                            </div>
+                        </SheetContent>
+                    </Sheet>
                 </div>
                 <Separator />
             </header>
