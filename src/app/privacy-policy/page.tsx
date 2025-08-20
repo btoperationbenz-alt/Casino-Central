@@ -7,7 +7,7 @@ import { Separator } from "@/components/ui/separator";
 import { Gamepad2, Home, Shield, Mail, Info, FileText, PanelLeft } from "lucide-react";
 import Link from 'next/link';
 import React from "react";
-import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
+import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
 
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
@@ -41,6 +41,7 @@ export default function PrivacyPolicyPage() {
                             </Button>
                         </SheetTrigger>
                         <SheetContent side="left">
+                            <SheetTitle className="sr-only">Menu</SheetTitle>
                             <div className="flex flex-col gap-4 p-4">
                                 <div className="flex items-center gap-2 text-2xl font-bold text-primary">
                                     <Gamepad2 className="w-8 h-8" />

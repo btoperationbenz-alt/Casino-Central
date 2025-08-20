@@ -9,7 +9,7 @@ import { Gamepad2, Home, Shield, Mail, Info, FileText, Zap, Wrench, User, Bot, T
 import Image from 'next/image';
 import Link from 'next/link';
 import React from "react";
-import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
+import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
     <Link href={href} className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
@@ -20,6 +20,7 @@ const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode
 
 export default function CasinoPage() {
     const handleDownload = (url: string) => {
+        if (!url) return;
         const link = document.createElement('a');
         link.href = url;
         link.setAttribute('download', '');
@@ -51,6 +52,7 @@ export default function CasinoPage() {
                             </Button>
                         </SheetTrigger>
                         <SheetContent side="left">
+                            <SheetTitle className="sr-only">Menu</SheetTitle>
                             <div className="flex flex-col gap-4 p-4">
                                 <div className="flex items-center gap-2 text-2xl font-bold text-primary">
                                     <Gamepad2 className="w-8 h-8" />

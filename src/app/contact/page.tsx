@@ -14,7 +14,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
+import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
 
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
@@ -73,6 +73,7 @@ export default function ContactPage() {
                             </Button>
                         </SheetTrigger>
                         <SheetContent side="left">
+                            <SheetTitle className="sr-only">Menu</SheetTitle>
                             <div className="flex flex-col gap-4 p-4">
                                 <div className="flex items-center gap-2 text-2xl font-bold text-primary">
                                     <Gamepad2 className="w-8 h-8" />
