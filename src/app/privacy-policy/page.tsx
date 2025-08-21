@@ -1,6 +1,5 @@
 
 "use client";
-import type { Metadata } from 'next';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
@@ -8,10 +7,6 @@ import { Gamepad2, Home, Shield, Mail, Info, FileText, PanelLeft } from "lucide-
 import Link from 'next/link';
 import React from "react";
 import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
-
-export const metadata: Metadata = {
-  title: "Privacy Policy | PNG ONLINE CASINO",
-};
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
     <Link href={href} className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">

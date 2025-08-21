@@ -1,6 +1,5 @@
 
 "use client";
-import type { Metadata } from 'next';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
@@ -15,10 +14,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
-
-export const metadata: Metadata = {
-  title: "Contact Us | PNG ONLINE CASINO",
-};
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
     <Link href={href} className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
