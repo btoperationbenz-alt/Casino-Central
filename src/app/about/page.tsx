@@ -10,7 +10,7 @@ import React from "react";
 import { Sheet, SheetTrigger, SheetContent, SheetTitle } from "@/components/ui/sheet";
 
 export const metadata: Metadata = {
-  title: "About Us | PNG ONLINE CASINO",
+  title: "PNG ONLINE CASINO",
 };
 
 const NavLink = ({ href, icon, children }: { href: string, icon: React.ReactNode, children: React.ReactNode }) => (
